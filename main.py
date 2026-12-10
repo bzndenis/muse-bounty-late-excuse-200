@@ -1,6 +1,6 @@
 import os
 
-TEXT = "My alarm clock and I had a disagreement about what 'morning' means. It won the argument, I lost an hour, and my snooze button has filed for overtime - apparently even it needs a break from me."
+TEXT = "My alarm clock and I could not agree on what 'morning' means. It won the argument, I lost an hour, and my snooze button has filed for overtime - apparently even it needs a break from me."
 
 
 def main():
